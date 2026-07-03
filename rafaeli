@@ -1,1 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa do Mundo - Jogadores e Bandeiras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header>
+        <h1>Craques da Copa do Mundo</h1>
+    </header>
+
+    <main class="container-copa">
+        <div class="card-jogador">
+            <div class="bandeira-container">
+                <img src="imagens/bandeira-brasil.png" alt="Bandeira do Brasil" class="bandeira">
+            </div>
+            <img src="imagens/neymar.png" alt="Jogador" class="foto-jogador">
+            <h2>Neymar Jr</h2>
+            <p>Posição: Atacante</p>
+        </div>
+
+        <div class="card-jogador">
+            <div class="bandeira-container">
+                <img src="imagens/bandeira-argentina.png" alt="Bandeira da Argentina" class="bandeira">
+            </div>
+            <img src="imagens/messi.png" alt="Jogador" class="foto-jogador">
+            <h2>Lionel Messi</h2>
+            <p>Posição: Atacante</p>
+        </div>
+    </main>
+
+</body>
+</html>
+/* Configurações Gerais */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0f172a;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    border-bottom: 4px solid #eab308; /* Detalhe em dourado */
+}
+
+/* Container dos Cards */
+.container-copa {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+/* Card do Jogador */
+.card-jogador {
+    background-color: #1e293b;
+    border-radius: 12px;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    border: 2px solid #334155;
+    transition: transform 0.2s;
+}
+
+.card-jogador:hover {
+    transform: scale(1.05);
+    border-color: #eab308;
+}
+
+/* Estilização da Bandeira (Canto superior) */
+.bandeira-container {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+.bandeira {
+    width: 40px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Estilização do Jogador */
+.foto-jogador {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #eab308;
+    margin-top: 15px;
+}
+
+h2 {
+    margin: 15px 0 5px 0;
+    font-size: 1.4rem;
+}
+
+p {
+    color: #94a3b8;
+    margin: 0;
+    font-size: 0.9rem;
+}
